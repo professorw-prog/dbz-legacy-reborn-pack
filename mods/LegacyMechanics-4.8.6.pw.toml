@@ -1,8 +1,0 @@
-name = "LegacyMechanics-4.8.6"
-filename = "LegacyMechanics-4.8.6.jar"
-side = "both"
-
-[download]
-url = "https://github.com/professorw-prog/dbz-legacy-reborn-pack/releases/download/files-v1/LegacyMechanics-4.8.6.jar"
-hash-format = "sha256"
-hash = "57c33787a2e9414f66d6e5014d3364c980e9e5e4da0df563aab2ecce0dd2a10d"

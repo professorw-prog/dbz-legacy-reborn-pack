@@ -5570,8 +5570,8 @@ hash = "69dea6ac6df628b84201b794c280acab0998f3de2eabfba954e0e61be8d46ab9"
 metafile = true
 
 [[files]]
-file = "mods/LegacyMechanics-4.8.6.pw.toml"
-hash = "d2f305b9a696bb157dfa47ae2f2b5ad9dfe63d21b257d78dc4fa858e2232e9a4"
+file = "mods/LegacyMechanics-4.8.7.pw.toml"
+hash = "6c832f3403a5a9f40cbbecae6ebfcf5e419bb1181dd549924a0c560380cdf0f8"
 metafile = true
 
 [[files]]
