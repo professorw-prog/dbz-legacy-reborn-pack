@@ -5738,8 +5738,8 @@ hash = "1869af199a8c3161de14b5e05e455a5949261190c9bcad7d2e6d13dc7999eb5e"
 metafile = true
 
 [[files]]
-file = "mods/dmzultimatekey-10.0.9.jar"
-hash = "09bea134341abffcb459268945c2535c1c5ef52fae95bee6d971eaca86ead27f"
+file = "mods/dmzultimatekey-10.2.9.jar"
+hash = "e0fcd80d541b13c641294fffaaa7ff86ad851c2c3e3fff66f37f1ee2e6dc1a62"
 
 [[files]]
 file = "mods/dmzultra-0.5.7-noscale.pw.toml"
