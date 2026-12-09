@@ -5477,8 +5477,8 @@ hash = "1869af199a8c3161de14b5e05e455a5949261190c9bcad7d2e6d13dc7999eb5e"
 metafile = true
 
 [[files]]
-file = "mods/dmzultimatekey-10.3.3.jar"
-hash = "20e39a7e18a29158d5abaf08211d05445966e6e62f72f68c68d9708c3cf79463"
+file = "mods/dmzultimatekey-10.3.4.jar"
+hash = "f50366ec32fe72694e2b26dceb05c6a494c0b253d9942feda672ecf23d600f97"
 
 [[files]]
 file = "mods/dmzultra-0.5.7-noscale.pw.toml"
@@ -5992,7 +5992,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "abbcdb11e5fec089b1bf7822804cdc59618bf8f4d9e3e92baaa26abc89c6ed03"
+hash = "afb7ae7b43031baba919295408fd0da257526f658a2bc4c88cc8139cceff29ab"
 preserve = true
 
 [[files]]
