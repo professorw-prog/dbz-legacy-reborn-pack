@@ -5437,10 +5437,6 @@ file = "config/tooltipstxf.json5"
 hash = "ebd2eb8b595aadde3571b5cc3fc379ef7cbe6f03b84b80a1bbcb5d3ff8abe1ce"
 
 [[files]]
-file = "config/torohealth.json"
-hash = "f766a59dba1e38b6571e236cbfb9171ef55d39f1758a4b89a4f89f731c0c4b8c"
-
-[[files]]
 file = "config/trades/lightmanscurrency/custom_banker_trades.json"
 hash = "f0616c88fccecdec2f7598c645bfae5b38c2a9149debf76d0d8c20d8ea796f59"
 
@@ -5570,8 +5566,8 @@ hash = "69dea6ac6df628b84201b794c280acab0998f3de2eabfba954e0e61be8d46ab9"
 metafile = true
 
 [[files]]
-file = "mods/DmzRageForms-1.9.9.jar"
-hash = "164602d25b0ef078958542aa9ca9ebd950acc0657939c36a2fd46e00ecd0b7da"
+file = "mods/DmzRageForms-1.9.11.jar"
+hash = "fe7d5f3e186d088a4a1e892941d17c767d47a5321a1d5e9c15498463064b5631"
 
 [[files]]
 file = "mods/LegacyMechanics-4.8.10.pw.toml"
@@ -6199,10 +6195,6 @@ metafile = true
 file = "mods/tooltips-txf.pw.toml"
 hash = "8700e9730a6aec4e337324589365749ef0a0849d16d5f8dcc92042c3c2679ca6"
 metafile = true
-
-[[files]]
-file = "mods/torohealth-1.20-forge-5.jar"
-hash = "5a1d41e6d17efb54cf941c41ff7c203a750baf10e4306f621a08e336333b1fc6"
 
 [[files]]
 file = "mods/universal-chat-translator.pw.toml"
