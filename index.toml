@@ -5318,8 +5318,8 @@ file = "mods/DmzRageForms-1.9.11.jar"
 hash = "fe7d5f3e186d088a4a1e892941d17c767d47a5321a1d5e9c15498463064b5631"
 
 [[files]]
-file = "mods/LegacyMechanics-4.8.14.pw.toml"
-hash = "3f1a3252e2577c2f2f328a236ceedc2869ee33cc94bf8db67b99aa059fd9ad38"
+file = "mods/LegacyMechanics-4.8.16.pw.toml"
+hash = "9812c4bd04dc63dabb40e8c7b792ad007b84cd195b6fa4f8d9c45e954466adc9"
 metafile = true
 
 [[files]]
