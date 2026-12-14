@@ -5655,8 +5655,8 @@ hash = "ed086cdfde6ba4bb175468a76f3df3b9517aea3fe95b09bed0f1fa70f7caeb6a"
 metafile = true
 
 [[files]]
-file = "mods/legacytextures-0.2.9.pw.toml"
-hash = "0611e28901ba2d9fc4f117d284845b5699c87939eac91563ecb977ab43ef33f9"
+file = "mods/legacytextures-0.3.0.pw.toml"
+hash = "4a6064f65e335afcc48e700c98c5f5bb3d68e44746011e25fbd0e9ec15ec4ff4"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "legacytextures-0.3.0"
+filename = "legacytextures-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/professorw-prog/dbz-legacy-reborn-pack/releases/download/files-v1/legacytextures-0.3.0.jar"
+hash-format = "sha256"
+hash = "dc81b32cc69b47de7fbb7cfa21389cf50e1c786f4b7b62a3bffcf3539547fe78"
