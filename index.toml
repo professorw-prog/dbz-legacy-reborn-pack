@@ -5314,6 +5314,10 @@ hash = "69dea6ac6df628b84201b794c280acab0998f3de2eabfba954e0e61be8d46ab9"
 metafile = true
 
 [[files]]
+file = "mods/DmzHollowFix-1.2.2.jar"
+hash = "aa7ac4f75afc16abdcaaf000acf9361becedeec8bac1f64a60da759aab8241bf"
+
+[[files]]
 file = "mods/DmzRageForms-1.9.11.jar"
 hash = "fe7d5f3e186d088a4a1e892941d17c767d47a5321a1d5e9c15498463064b5631"
 
