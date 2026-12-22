@@ -1,8 +1,8 @@
 name = "Shinobi Race"
-filename = "shinobirace-2.0.10.jar"
+filename = "shinobirace-2.0.11.jar"
 side = "both"
 
 [download]
-url = "https://github.com/professorw-prog/dbz-legacy-reborn-pack/releases/download/files-v1/shinobirace-2.0.10.jar"
+url = "https://github.com/professorw-prog/dbz-legacy-reborn-pack/releases/download/files-v1/shinobirace-2.0.11.jar"
 hash-format = "sha256"
-hash = "9f3b5dd4ea1e48d9ecc8806db1f73fd6ea04a29dd45fd1fe0277e2a8356166a3"
+hash = "39ae3460fa2f152dff99c6ae09ad43f7c70fa079d89edf010db9aec399393b50"

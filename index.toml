@@ -4999,6 +4999,7 @@ hash = "8ef7d1ba7d9858fd0ef6c4283182a60ba0e009e8a3149cc87ed2e9e7da79ba38"
 [[files]]
 file = "config/oculus.properties"
 hash = "19c895606666dfb124688d3aba57f3af1b6efb07b9eab5dbc531e2386f15e3d1"
+preserve = true
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -5840,7 +5841,7 @@ metafile = true
 
 [[files]]
 file = "mods/shinobirace.pw.toml"
-hash = "945f5beb006a21b3eacf486d37fb392e52656581b7c9f7e70db5fb7fe84ed15b"
+hash = "9e4e98f8489ccf5e7a4f0148c610bd8aca3a3c4cda3e306e3e6ea0b2dc7832fe"
 metafile = true
 
 [[files]]
