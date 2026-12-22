@@ -1,4 +1,4 @@
-name = "DBZ Legacy Reborn"
+name = "DBM: New Frontiers"
 author = "DBZ Legacy Reborn"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "13539d71f039fbb392b615b7f87ecf4d1bb6b66434041da5b62feac0ab495a9a"
+hash = "60ec01181fc662313c76901b04c294073bcf0eaa3cca5ea178eff81f5831b235"
 
 [versions]
 forge = "47.4.10"

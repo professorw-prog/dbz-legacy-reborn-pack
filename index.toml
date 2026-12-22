@@ -5482,8 +5482,8 @@ hash = "1869af199a8c3161de14b5e05e455a5949261190c9bcad7d2e6d13dc7999eb5e"
 metafile = true
 
 [[files]]
-file = "mods/dmzultimatekey-10.4.8.jar"
-hash = "47fd81470d514cf86f1a04a042c0d43e334373da44bb3a935b429c1e1cedb7fe"
+file = "mods/dmzultimatekey-14.3.0.jar"
+hash = "29ee3f4bddeba0ed3b4c0042973afd6fd7b7056e0f7e73c65fc675a436978623"
 
 [[files]]
 file = "mods/dmzultra-0.5.7-noscale.pw.toml"
@@ -5997,8 +5997,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "afb7ae7b43031baba919295408fd0da257526f658a2bc4c88cc8139cceff29ab"
-preserve = true
+hash = "7426b7cec4d4b35fddb2af0236b3bda170844405a5aa24c67eaadf7560a41f74"
 
 [[files]]
 file = "shaderpacks/RakounDarkVisuals_V2.6.0.zip"
