@@ -3218,7 +3218,7 @@ hash = "7984d8d6be126c9f09d2510a5d550275b06596600f7e46865e92e5be7bbe3927"
 
 [[files]]
 file = "config/dragonminez/forms/kaipath_kai.json"
-hash = "0a7220c90b947ca4d018a53580cd38ff3b504ba779f5077573ee12ad5564a5c4"
+hash = "49c293d752aeb16621b6406f8cf5bcbeacd61925a22e1d8d9f48de095353a331"
 
 [[files]]
 file = "config/dragonminez/forms/kaipath_kai.json.pre-metadata-recovery-backup"
@@ -5482,8 +5482,8 @@ hash = "1869af199a8c3161de14b5e05e455a5949261190c9bcad7d2e6d13dc7999eb5e"
 metafile = true
 
 [[files]]
-file = "mods/dmzultimatekey-14.3.0.jar"
-hash = "29ee3f4bddeba0ed3b4c0042973afd6fd7b7056e0f7e73c65fc675a436978623"
+file = "mods/dmzultimatekey-14.7.8.jar"
+hash = "fb18bbb5d0a54266ce04cfea9eec4607fdc202995c93c94425ecbf1b17a47199"
 
 [[files]]
 file = "mods/dmzultra-0.5.7-noscale.pw.toml"

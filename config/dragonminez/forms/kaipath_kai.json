@@ -87,9 +87,9 @@
       "tintColor": "#FF0000",
       "tintIntensity": 0.0,
       "modelScaling": [
-        "0.9375",
-        "0.9375",
-        "0.9375"
+        0.9375,
+        0.9375,
+        0.9375
       ],
       "strMultiplier": 1.5,
       "skpMultiplier": 1.5,
@@ -225,9 +225,9 @@
       "tintColor": "#FF0000",
       "tintIntensity": 0.0,
       "modelScaling": [
-        "0.9375",
-        "0.9375",
-        "0.9375"
+        0.9375,
+        0.9375,
+        0.9375
       ],
       "strMultiplier": 2.0,
       "skpMultiplier": 2.0,
